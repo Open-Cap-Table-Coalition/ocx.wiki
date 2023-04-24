@@ -8,6 +8,8 @@ components of this tool are intended to also be directly usable.
 **If you'd like to use this tool, or contribute to its development of these tools, please**
 **[see the repository.](../)** The purpose of this wiki is to capture certain reference information that may or may not "belong" in the code repository.
 
+## [[Known Limitations]]
+
 ## Reference Documents
 
 ### v0.4
