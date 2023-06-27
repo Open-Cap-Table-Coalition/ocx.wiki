@@ -13,7 +13,7 @@ components of this tool are intended to also be directly usable.
 ## Reference Documents
 
 ### v1.0
-- [OCX v.0.4.xlsx reference doc](https://github.com/captable/ocx/files/11883157/OCX.v.1.0.xlsx)
+- [OCX v.1.0.xlsx reference doc](https://github.com/captable/ocx/files/11883157/OCX.v.1.0.xlsx)
 
 ### v0.4
 - [OCX v.0.4.xlsx reference doc](https://github.com/captable/ocx/files/11265982/OCX.v.0.4.xlsx)
